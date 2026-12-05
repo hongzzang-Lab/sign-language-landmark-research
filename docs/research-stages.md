@@ -1,11 +1,11 @@
 # Research Stages & Methods
 
-This page documents the scope of each stage without releasing code, sensitive datasets or unpublished implementation details.
+Public research stages and previously presented feature representations.
 
 - **KCI · Application — Published (2026):** Emergency sign language interpretation
 - **[CICS'26 · Representation](cics-2026.md) — Official program SS07-07:** Feature combinations and robustness to input corruption
-- **IPIU-oriented · Reliability — Ongoing:** Missing-landmark restoration, feature error and recognition
-- **Future · Adaptation — Exploratory:** Input reliability-aware feature processing
+- **IPIU-oriented · Reliability — Ongoing:** Landmark reliability under incomplete observations
+- **Future · Adaptation — Exploratory:** Robust landmark-based recognition
 
 ## Feature representations
 
@@ -17,12 +17,5 @@ The investigated landmark input uses **51 landmarks** (9 upper-body landmarks an
 - **347D:** Additional hand/finger-angle geometry
 
 These are project-specific representations rather than universal sign-language-recognition standards.
-
-## Reliability and evaluation
-
-- **Missing observations and temporal padding are not equivalent.** They require different masks or validity handling.
-- **Coordinate RMSE and recognition Macro-F1 are different evaluation objectives.** Lower landmark error does not guarantee improved downstream recognition.
-- **Signer-disjoint splits and consistent data protocols** are necessary when discussing generalization.
-- **Streaming robustness must be demonstrated** rather than inferred from offline classification accuracy.
 
 [Back to README](../README.md) · [CICS'26 research](cics-2026.md) · [Research Flow](research-flow.md)
