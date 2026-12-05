@@ -48,3 +48,9 @@ A continuous study of landmark-based sign language recognition, progressing from
 긴급상황 수어 해석(KCI)에서 시작해 랜드마크 특징의 유효성과 강건성(CICS)을 검증하고, 신뢰성 높은 수어 인식으로 연구를 확장하고 있습니다.
 
 </details>
+
+## Copyright and Usage
+
+© 2026 Jeong-Min Hong. **All rights reserved.**
+
+See the [copyright notice](COPYRIGHT.md) for the terms covering original portfolio materials. Published papers, jointly authored works and third-party materials retain their respective terms. Please cite the corresponding publications when referring to this research.
