@@ -23,32 +23,13 @@
 
 ## Overview
 
-This repository documents how one practical sign language recognition project evolved into a broader investigation of **landmark-derived features, input reliability, and downstream recognition**.
-
-> **How do we build an accurate sign language recognizer—and how can we trust its representations when landmark observations become unreliable?**
+A continuous study of landmark-based sign language recognition, progressing from practical applications to feature validation and robust recognition.
 
 ## Research Flow
 
 <p align="center">
-  <img src="assets/research-journey.svg" alt="Four-stage research roadmap: emergency SLR application, feature validation, missing-landmark analysis, and adaptive robustness" width="100%"/>
+  <img src="assets/research-journey.svg" alt="Four research stages: application, feature validation, landmark reliability, and future robustness research" width="100%"/>
 </p>
-
-<p align="center">
-  <img src="assets/research-stage-table.svg" alt="White-background overview of four research stages, core questions and confirmed statuses" width="100%"/>
-</p>
-
-### From application to adaptation
-
-The starting point was a working emergency interpretation system. Follow-up research investigated whether adding engineered features really improves recognition under clean and degraded landmark observations. This raised a deeper question: **does a better coordinate reconstruction necessarily preserve the motion and geometric features that a classifier needs?**
-
-The next direction is to explore reliability-aware adaptation instead of treating every input frame and landmark as equally dependable.
-
-## Research Focus
-
-- **Landmark representation:** 153D, 306D, 317D, and 347D project-specific feature sets
-- **Robustness:** Landmark noise, hand occlusion, missing observations, and temporal frame skipping
-- **Evaluation:** Coordinate errors, derived-feature distortions, and sign recognition metrics
-- **Long-term question:** Input-adaptive processing under practical streaming constraints
 
 ## Publications & Conference Research
 
@@ -58,14 +39,12 @@ The next direction is to explore reliability-aware adaptation instead of treatin
 
 **Hong Jeongmin & Lee Yae Sop (2026).** *Landmark 기반 수어 인식에서 특징 조합에 따른 성능 및 입력 변형 민감도 비교*. **CICS'26**, Special Session 7, SS07-07. [Official program](https://cics.kiee.or.kr/pages/special_session.vm) · [Study overview](docs/cics-2026.md).
 
-Explore the **[research flow](docs/research-flow.md)**, **[methods overview](docs/research-stages.md)**, and **[publication status](docs/publications.md)** for the full narrative and confirmed milestones.
-
 > [!NOTE]
-> This is a **public-facing research portfolio**, not a source-code or dataset release. Raw datasets, private evaluation artifacts, model weights, and unpublished implementation details are excluded. Numbers from different datasets or evaluation protocols should not be compared directly.
+> This portfolio summarizes public research outcomes and ongoing research themes. Unpublished methods, results, code, and datasets are not included.
 
 <details>
 <summary><strong>한국어 요약</strong></summary>
 
-긴급상황 수어 해석 애플리케이션 구현(KCI)에서 시작, 랜드마크 파생 특징의 유효성과 교란 강건성(CICS)을 검증하고, 결측 랜드마크 복원에 따른 좌표·파생 특징·인식 성능의 관계(IPIU 준비)를 분석하는 연구의 발전 과정을 기록. 향후 연구에서는 입력 신뢰도에 적응하는 강건한 수어 인식을 탐색할 계획.
+긴급상황 수어 해석(KCI)에서 시작해 랜드마크 특징의 유효성과 강건성(CICS)을 검증하고, 신뢰성 높은 수어 인식으로 연구를 확장하고 있습니다.
 
 </details>
