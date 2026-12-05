@@ -18,8 +18,8 @@ The presentation is listed in the official conference schedule. An individual pu
 
 ## Research development
 
-- **IPIU-oriented missing-landmark analysis — Ongoing:** Manuscript in preparation; no acceptance claim
-- **Input-adaptive robustness — Future research:** Exploratory direction only
+- **IPIU-oriented landmark reliability — Ongoing:** Manuscript in preparation; no acceptance claim
+- **Adaptive robustness — Future research:** Exploratory direction only
 
 > Public descriptions are intentionally limited to confirmed work and high-level research goals.
 
